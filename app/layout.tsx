@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ruthik Sravanth | Software Developer Portfolio",
   description:
-    "Explore the portfolio of Ruthik Sravanth, Computer Science graduate from KL University. Discover projects in software development, machine learning, data analytics and cloud computing.",
+    "Explore the portfolio of Ruthik Sravanth, Computer Science graduate from KL University. Discover projects in software development, machine learning, generative AI and data analytics.",
 
   keywords: [
     "Ruthik Sravanth",
@@ -24,7 +24,6 @@ export const metadata: Metadata = {
     "Computer Science Graduate",
     "Python Developer",
     "AWS",
-    "Google Cloud",
     "Machine Learning",
     "Data Analytics",
     "Portfolio",
@@ -35,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ruthik Sravanth | Developer Portfolio",
     description:
-      "Building meaningful technology through software, data and cloud computing.",
+      "Building practical applications through software development, machine learning and applied AI.",
     type: "website",
   },
 };
