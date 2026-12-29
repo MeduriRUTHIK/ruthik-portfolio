@@ -663,13 +663,13 @@ return (
               </p>
 
               <p className="mt-4 text-sm leading-7 text-[#777670]">
-                Completed a 10-week virtual internship gaining hands-on
-                exposure to AWS cloud services, deployment concepts and
-                infrastructure fundamentals.
+                Completed a 10-week virtual internship through NEAT (Eduskills),
+                gaining exposure to AWS cloud computing technology and its
+                core services.
               </p>
 
               <div className="mt-4 flex flex-wrap gap-2">
-                {["AWS EC2", "Amazon S3", "IAM", "Cloud Computing"].map(item => (
+                {["AWS", "Amazon EC2", "Amazon S3", "Cloud Computing"].map(item => (
                   <span
                     key={item}
                     className="rounded-full border border-black/10 px-3 py-2 text-xs text-[#777670]"
