@@ -22,22 +22,22 @@ const skills = [
   {
     title: "Programming",
     icon: Code2,
-    items: ["Python", "JavaScript", "TypeScript", "SQL"],
+    items: ["Python", "SQL", "JavaScript"],
   },
   {
     title: "Development",
     icon: Terminal,
-    items: ["React", "Next.js", "FastAPI", "HTML", "CSS", "Tailwind CSS"],
+    items: ["FastAPI", "REST APIs", "HTML", "CSS", "Tailwind CSS"],
   },
   {
     title: "Data & AI",
     icon: Database,
-    items: ["Pandas", "NumPy", "Scikit-learn", "Random Forest", "XGBoost"],
+    items: ["Pandas", "NumPy", "Scikit-learn", "RAG", "ChromaDB"],
   },
   {
     title: "Cloud & Security",
     icon: Cloud,
-    items: ["AWS", "Linux", "Cybersecurity Fundamentals"],
+    items: ["AWS", "Linux", "Cloud Fundamentals"],
   },
 ];
 
@@ -49,11 +49,11 @@ const projects = [
     category: "MACHINE LEARNING · FULL STACK",
     title: "Agricultural Yield Prediction System",
     description:
-      "Developed a machine learning-powered agricultural prediction platform integrating weather, soil and historical crop production data through external APIs.",
+      "Built a crop-yield prediction platform using weather, soil and historical production data. Compared Linear Regression, Random Forest and XGBoost models, with Random Forest selected for the final prediction workflow.",
     stack: [
       "Python",
       "FastAPI",
-      "PostgreSQL",
+      "SQLite",
       "Random Forest",
       "XGBoost",
       "NASA POWER",
@@ -64,6 +64,23 @@ const projects = [
   },
   {
     number: "02",
+    visual: "mediassist",
+    category: "GENERATIVE AI · RAG",
+    title: "MediAssist – Medical Knowledge Assistant",
+    description:
+      "Developed a retrieval-augmented chatbot prototype using a curated medical knowledge base, semantic embeddings and similarity search. Added an emergency-keyword path to surface urgent-care guidance.",
+    stack: [
+      "Python",
+      "FastAPI",
+      "Gemini API",
+      "ChromaDB",
+      "Sentence Transformers",
+      "RAG",
+    ],
+    link: "https://github.com/MeduriRUTHIK/MediAssist",
+  },
+  {
+    number: "03",
     visual: "astrology",
     category: "FULL STACK DEVELOPMENT",
     title: "Astrological Prediction System",
@@ -80,7 +97,7 @@ const projects = [
     link: "https://github.com/MeduriRUTHIK/Astrology_sdp",
   },
   {
-    number: "03",
+    number: "04",
     visual: "sales",
     category: "DATA ANALYTICS · BUSINESS INTELLIGENCE",
     title: "Sales Performance Analysis",
@@ -196,9 +213,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-8 max-w-xl text-lg leading-8 text-[#777670]">
-            A Computer Science graduate passionate about building meaningful
-            technology through software development, data science and
-            emerging technologies.
+            A Computer Science graduate interested in building practical software and AI-powered applications. I enjoy working with Python, data, APIs and emerging technologies to solve real-world problems.
           </p>
 
           {/* HERO BUTTONS */}
@@ -344,15 +359,10 @@ export default function Home() {
     <ScrollReveal delay={0.2}>
       <div className="space-y-6 text-base leading-8 text-[#777670]">
         <p>
-          I'm a Computer Science graduate from KL University with a
-          strong interest in technology, problem-solving and continuous
-          learning.
+          I'm a Computer Science graduate from Koneru Lakshmaiah University with a CGPA of 9.1 and an interest in software development, machine learning and applied AI.
         </p>
         <p>
-          My interests span software engineering, data analytics,
-          machine learning, cloud computing and cybersecurity. I enjoy
-          exploring different technologies and understanding how they
-          can solve real-world problems.
+          I have worked on projects involving backend APIs, data analytics, machine learning and retrieval-augmented generation. I enjoy learning new tools and turning ideas into useful applications.
         </p>
         <p>
           Beyond technology, I enjoy music, playing guitar and exploring
@@ -475,6 +485,28 @@ return (
                   <div className="mt-2 font-semibold">Random Forest</div>
                   <div className="mt-1 text-xs text-gray-500">
                     Crop yield prediction
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {project.visual === "mediassist" && (
+              <div className="w-full max-w-sm rounded-2xl bg-[#20201E] p-6 text-white shadow-xl">
+                <div className="flex items-center justify-between text-xs text-[#B6C5AE]">
+                  <span>MEDICAL KNOWLEDGE ASSISTANT</span>
+                  <Sparkles size={18} />
+                </div>
+                <h3 className="mt-8 text-2xl font-semibold">MediAssist</h3>
+                <p className="mt-1 text-xs text-white/55">Retrieval-augmented chatbot prototype</p>
+                <div className="mt-7 space-y-3">
+                  <div className="rounded-xl bg-white/10 p-4">
+                    <p className="text-xs text-[#B6C5AE]">KNOWLEDGE RETRIEVAL</p>
+                    <p className="mt-2 text-sm">Semantic search over curated medical text</p>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {["FastAPI", "Gemini", "ChromaDB", "Embeddings"].map((item) => (
+                      <span key={item} className="rounded-full border border-white/15 px-3 py-2 text-xs text-white/75">{item}</span>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -701,41 +733,6 @@ return (
               </h3>
 
               <div className="grid gap-4 sm:grid-cols-2">
-
-                {/* GOOGLE CLOUD */}
-                <ScrollReveal delay={0.1}>
-                  <a
-                    href="https://www.credly.com/badges/41e81092-19d7-454a-af8e-b666127f9163/public_url"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group block h-full rounded-2xl border border-black/5 bg-[#FAF9F6] p-6 transition hover:-translate-y-1 hover:shadow-lg"
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs font-semibold uppercase tracking-widest text-[#879681]">
-                        GOOGLE CLOUD
-                      </span>
-
-                      <ArrowUpRight
-                        size={20}
-                        className="text-[#879681] transition group-hover:translate-x-1 group-hover:-translate-y-1"
-                      />
-                    </div>
-
-                    <h4 className="mt-6 text-xl font-semibold">
-                      Associate Cloud Engineer
-                    </h4>
-
-                    <p className="mt-3 text-sm leading-7 text-[#777670]">
-                      Google Cloud certification demonstrating knowledge of
-                      deploying, managing and maintaining cloud solutions.
-                    </p>
-
-                    <div className="mt-6 flex items-center gap-2 text-sm font-medium text-[#879681]">
-                      <ShieldCheck size={18} />
-                      View Credential on Credly
-                    </div>
-                  </a>
-                </ScrollReveal>
 
                 {/* AWS */}
                 <ScrollReveal delay={0.2}>
